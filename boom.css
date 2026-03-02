@@ -1,0 +1,30 @@
+h1 {
+    display: block;
+    font-size: 2em;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+}
+img {width: 320px;
+height: 556px};
+
+
+nav{
+    /* text-align: -webkit-center;
+    text-decoration-line: none;
+    list-style-position: inside;
+    font-size: xxx-large;
+    font-family: cursive;
+    background: wheat;
+    padding: 1%;
+    margin-bottom: 1%; */
+}
+
+ul{
+
+    /* list-style-type: disclosure-closed;
+    text-align: -webkit-center;
+    background: antiquewhite; */
+}
